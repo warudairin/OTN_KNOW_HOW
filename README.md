@@ -9,3 +9,4 @@
 ## AI開発手法
 
 - [AIzuchiプログラミング（アイプロ） Ver.0.1](ai-development/AIZUCHI_PROGRAMMING.md)
+- [プログラミング思想 ― 思考を部品にする実装設計 Ver.0.1](ai-development/PROGRAMMING_PHILOSOPHY.md)
